@@ -1,0 +1,10 @@
+FI per reconstructed link: electron 0.15701593, optical-first 0.28230846, global joint 0.35990544, coherent independent 0.98317501
+Photon + analyzer (X,Y,Z): 0.78743252 0.42451810 -0.44691656
+Polarization outcome probability 0.53095236; electron angle 17.66617 deg
+Polarization outcome probability 0.46904764; electron angle 294.32418 deg
+eta=1.00 v=1.00: first=7, ratio at 1,4,8,16,32 = 0.16219, 0.64877, 1.29754, 2.59508, 5.19016
+eta=0.98 v=1.00: first=7, ratio at 1,4,8,16,32 = 0.16356, 0.65043, 1.28890, 2.51764, 4.70417
+eta=0.98 v=0.99: first=8, ratio at 1,4,8,16,32 = 0.16030, 0.60018, 1.09745, 1.82524, 2.47250
+eta=0.90 v=0.98: first=None, ratio at 1,4,8,16,32 = 0.16261, 0.54920, 0.84136, 0.86880, 0.32423
+eta=0.80 v=0.95: first=None, ratio at 1,4,8,16,32 = 0.15995, 0.40339, 0.36898, 0.10548, 0.00230
+Four-outcome probability FI and 21 numerical sphere optimizations passed.

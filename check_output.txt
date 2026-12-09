@@ -1,0 +1,8 @@
+Certified 1-pass assisted FI in (0.2823084614, 0.2823084615)
+Specimen-path population 0.4351444092
+eta=1.00, v=1.00: first pass count beating free-reference single-pass benchmark = 7
+eta=0.98, v=1.00: first pass count beating free-reference single-pass benchmark = 7
+eta=0.98, v=0.99: first pass count beating free-reference single-pass benchmark = 8
+eta=0.90, v=0.98: first pass count beating free-reference single-pass benchmark = None
+eta=0.80, v=0.95: first pass count beating free-reference single-pass benchmark = None
+Exact arithmetic and threshold checks passed.

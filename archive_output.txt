@@ -1,0 +1,8 @@
+Full-precision display mean FI 0.28230846
+First retained-chain mean FI 0.28230847; analyzer X,Y,Z in chain basis 0.31878732 0.77043792 0.55208700
+electron only 2.5%, median, 97.5%: 0.1452594 0.1570873 0.1693008
+optimal per draw 2.5%, median, 97.5%: 0.2625776 0.2838358 0.3059178
+frozen physical settings 2.5%, median, 97.5%: 0.2610461 0.2825429 0.3046140
+coherent independent at same p 2.5%, median, 97.5%: 0.9728394 0.9831660 0.9911226
+lossless first k for frozen settings 2.5%, median, 97.5%: 6.0000000 7.0000000 7.0000000
+Retained entries: 900000
